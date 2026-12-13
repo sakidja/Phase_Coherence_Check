@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Phase Coherence Check"
+authors:
+  - family-names: Sakidja
+    given-names: Ridwan
+    affiliation: Missouri State University
+repository-code: "https://github.com/sakidja/Phase_Coherence_Check"

@@ -1,0 +1,5 @@
+qiskit
+mpmath
+numpy
+matplotlib
+pillow

@@ -1,0 +1,35 @@
+{
+  "title": "Phase Coherence Check: extended Riemann, Schanuel, p adic Schanuel, Leopoldt and the odd zeta values as one quantum register",
+  "upload_type": "software",
+  "description": "Quantum registers that read five problems from OpenAI's manuscripts of 12 December 2026 (extended Riemann, Schanuel, p adic Schanuel, Leopoldt, odd zeta values) as a single phase coherence check: a normalized register, a diagonal unitary U(t) and a Hadamard test read on one ancilla, an inverse quantum Fourier transform. Each statement has no second moment, each proof supplies an inner product and builds its bound on it, so each result is conditional. Python scripts, a Google Colab notebook, figures and raw data.",
+  "creators": [
+    {
+      "name": "Sakidja, Ridwan",
+      "affiliation": "Missouri State University"
+    }
+  ],
+  "keywords": [
+    "phase coherence",
+    "Hadamard test",
+    "quantum Fourier transform",
+    "Riemann hypothesis",
+    "Schanuel conjecture",
+    "Leopoldt conjecture",
+    "Step0_Audit",
+    "Forensics of a Leak",
+    "lossy compression blunder"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24045182",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24903945",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "AI (LLM) assistance (Claude, Anthropic) was used in preparing code and text. The framework, calculations and analysis are the author's, and the author takes full responsibility for the scientific content."
+}
